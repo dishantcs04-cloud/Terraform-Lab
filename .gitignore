@@ -1,0 +1,20 @@
+# Downloaded providers/modules, rebuilt by terraform init
+.terraform/
+
+# State files, which can hold secrets (yours live in Azure, this is a safety net)
+*.tfstate
+*.tfstate.*
+
+# Saved plan files, which can hold secrets too
+tfplan
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local-only overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
